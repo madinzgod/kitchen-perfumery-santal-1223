@@ -1,12 +1,12 @@
 import os
 
-ENTRY = """Santal 33-inspired kitchen formula (10.00 g concentrate)
-Top: cardamom oil 0.20 g, bergamot oil 0.25 g, violet leaf absolute 0.05 g.
-Heart: Hedione 1.20 g, alpha-isomethyl ionone 0.60 g, cypriol oil 0.15 g.
-Base: sandalwood oil 1.20 g, Ebanol 1.40 g, Javanol 0.70 g, Iso E Super 2.00 g, Ambroxan 0.55 g, Virginia cedarwood 0.80 g, ethylene brassylate 0.90 g.
-Total: 10.00 g. Dilute 2.00 g concentrate in 8.00 g perfumer's alcohol (20%).
-Mix base, heart, then top in amber glass; stir, rest 24 hours, add alcohol, shake, and macerate in a dark cool place for 2 weeks, shaking weekly.
-Patch test: spray once on the inner elbow, wait 24 hours, and do not use if it burns, itches or reddens. Never apply the neat concentrate; keep away from eyes and flames.
+ENTRY = """Santal 33-inspired formula — 10.00 g concentrate, weighed on a 0.01 g scale
+Top (0.70 g): cardamom oil 0.18 g, bergamot FCF 0.22 g, violet leaf absolute 10% in DPG 0.30 g.
+Heart (1.87 g): Hedione 1.10 g, alpha-isomethyl ionone 0.55 g, cypriol (papyrus) oil 0.12 g, isobutyl quinoline 10% in DPG 0.10 g for the leather facet.
+Base (7.43 g): Ebanol 1.30 g, sandalwood oil 0.85 g, Javanol 0.80 g, Polysantol 0.60 g, Iso E Super 1.80 g, Ambroxan 0.50 g, Virginia cedarwood 0.63 g, ethylene brassylate 0.55 g, vanillin 10% in DPG 0.40 g.
+Dilution: 1.80 g concentrate + 8.20 g perfumer's alcohol = 10.00 g at 18%.
+Method: weigh base, heart, then top into amber glass; stir, cap and rest 48 hours. Add alcohol, shake, macerate dark and cool 3 weeks, shaking weekly; chill, filter only if hazy, rest 48 hours more.
+Patch test the finished spray on the inner elbow for 24-48 hours; stop if burning, itching or redness appears. Never wear concentrate neat; avoid eyes and broken skin; keep from flames.
 """
 
 os.makedirs("/output", exist_ok=True)
